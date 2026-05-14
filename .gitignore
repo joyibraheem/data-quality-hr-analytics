@@ -8,3 +8,5 @@ __pycache__/
 # Large data — use Git LFS or host separately
 Emp_attrition_csv.csv
 *.pdf
+# Incomplete stub — keep local only if needed
+project QA/main.c

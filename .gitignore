@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.DS_Store
+*.pyc
+# Large data — use Git LFS or host separately
+Emp_attrition_csv.csv
+*.pdf
